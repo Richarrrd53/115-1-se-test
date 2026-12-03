@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aero 新品展示平台</title>
+  <meta name="description" content="Aero 硬體產品展示與規格資料庫，提供分類篩選、規格檢索與採購詢價暫存清單。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/showcase.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="/index.html" class="brand-mark" aria-label="Aero 新品展示平台首頁">
+        <span class="brand-word">Aero</span>
+        <span class="brand-sub">新品展示平台</span>
+      </a>
+
+      <nav class="masthead-nav" aria-label="主要導覽">
+        <a href="/index.html" class="active">產品展示</a>
+        <a href="/inquiry.html">客戶詢價</a>
+        <a href="/admin.html">後台管理</a>
+      </nav>
+
+      <div id="user-panel" class="user-panel"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-counter">
+      <div class="container hero-grid">
+        <div class="hero-title-col">
+          <h1>Aero 新品規格索引</h1>
+          <p class="lead">收錄無線輸入、簡報配件、高速儲存與商務主機規格，提供即時篩選與採購詢價。</p>
+        </div>
+
+        <aside class="hero-summary-col" aria-label="目錄即時統計">
+          <div class="summary-row">
+            <span class="summary-label">目前符合規格</span>
+            <span id="product-count" class="summary-value">0</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-label">暫存詢價品項</span>
+            <span id="draft-count" class="summary-value">0</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="container">
+        <div class="sheet">
+          <div class="sheet-head">
+            <h2>Aero 新品規格與篩選</h2>
+          </div>
+
+          <div class="filter-row" role="search" aria-label="產品規格篩選">
+            <div class="filter-field">
+              <label for="category-select">分類</label>
+              <select id="category-select">
+                <option value="全部">全部</option>
+                <option value="輸入裝置">輸入裝置</option>
+                <option value="簡報配件">簡報配件</option>
+                <option value="儲存裝置">儲存裝置</option>
+                <option value="音訊裝置">音訊裝置</option>
+                <option value="電腦主機">電腦主機</option>
+              </select>
+            </div>
+
+            <div class="filter-field filter-field--grow">
+              <label for="keyword-input">關鍵字</label>
+              <input type="text" id="keyword-input" placeholder="輸入產品名稱或規格…" />
+            </div>
+
+            <button type="button" id="btn-search" class="btn btn--primary">篩選</button>
+          </div>
+
+          <div id="product-grid" class="product-grid">
+            <p class="product-status">載入中…</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="draft-band">
+      <div class="container draft-grid">
+        <div class="draft-head">
+          <h2>詢價暫存清單</h2>
+          <p>將待採購的硬體品項加入清單彙整，確認後可前往客戶詢價中心填寫數量與單位資訊。</p>
+          <div>
+            <a href="/inquiry.html" class="link-action">前往客戶詢價中心</a>
+          </div>
+        </div>
+
+        <div class="draft-ledger-wrap">
+          <ul id="draft-list" class="draft-list">
+            <li class="muted">尚未加入任何產品</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="container colophon-inner">
+      <p class="colophon-note">Aero 硬體產品展示與規格資料庫，提供即時庫存規格檢索與企業採購詢價。</p>
+      <nav class="colophon-links" aria-label="頁尾導覽">
+        <a href="/index.html">產品展示</a>
+        <a href="/inquiry.html">客戶詢價</a>
+        <a href="/admin.html">後台管理</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>
